@@ -1,5 +1,3 @@
-import re # ? regular expressions library (ignores caps spaces and stuff)
-
 COMMANDS = {
     "stop": ["stop"],
     "fetch": ["fetch", "go fetch"],
