@@ -15,7 +15,7 @@ void    reply(const char *command)
 
 void    setup()
 {
-    Serial.begin(115200); // ! DO NOT DELETE std serial begin for debbuging 
+    Serial.begin(115200); // !  
 
     WiFi.begin(WIFI_NAME, WIFI_PASS); // start connecting to the wifi
     Serial.print("connecting"); // print that
@@ -28,7 +28,7 @@ void    setup()
 
     Serial.println();                              // new line
     Serial.print("ESP32 IP: ");                    // print text (no new line.)
-    Serial.println(WiFi.localIP());                // on the same line 
+    Serial.println(WiFi.localIP());                // on the same line print its ip so we can use it the main.py
 
     server.on("/fetch", []() { reply("fetch"); });  // /fetch runs reply("fetch")
     server.on("/come",  []() { reply("come"); });   // /come runs reply("come")

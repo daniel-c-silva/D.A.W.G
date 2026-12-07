@@ -1,0 +1,6 @@
+.pio/
+venv/
+model*/
+build/
+compile_commands.json
+__pycache__/
