@@ -24,7 +24,8 @@ def listen_for_command():
 
 
     print(json.loads(STT_array)["text"]); # * extra little full line just to see if its working right  !!!!4 dec 2026.
-    if (command ==  "fetch"):
+
+    if (command == "fetch"):
         print(command);
         return 1;
     elif (command == "drop"):
