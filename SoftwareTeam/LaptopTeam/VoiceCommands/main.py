@@ -1,6 +1,6 @@
 import requests;
 
-from SoftwareTeam.LaptopTeam.VoiceCommands.STT import listen_for_command;
+from STT import listen_for_command;
 
 ESP32_IP = "---.---.-.--"; # * looks like morse code but its a place holder lmao
 

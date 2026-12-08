@@ -4,7 +4,7 @@ import sounddevice as sd; # ? ears
 from vosk import Model, KaldiRecognizer; # ? brain to unerstand speech as text.
 
 # ! import our functions
-from SoftwareTeam.LaptopTeam.VoiceCommands.command_parser import parse_command;
+from command_parser import parse_command;
 
 model = Model("model-en"); # * I chose the english recognition model, simpler.
 rec = KaldiRecognizer(model, 16000); # * use the model + samplerate of 16000 samples a second. standard so audio doesnt get lost.
