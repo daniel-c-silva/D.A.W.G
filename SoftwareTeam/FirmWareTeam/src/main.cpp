@@ -36,7 +36,3 @@ void    setup()
     server.on("/stop",  []() { reply("stop"); });   // /stop runs reply("stop")
     server.begin();
 }
-
-void loop() {
-    server.handleClient();       // check for new requests none stop.
-}
