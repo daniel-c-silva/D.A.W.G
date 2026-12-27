@@ -1,5 +1,6 @@
 # Voice / Laptop Software TODO
 
+- [ ] Convert to uv with local .venv
 - [ ] Document voice recognition and command-parser setup.
 - [ ] Confirm supported commands and expected ESP32 responses.
 - [ ] Improve command parsing and handle unknown/noisy phrases.
