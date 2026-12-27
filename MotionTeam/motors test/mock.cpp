@@ -9,26 +9,26 @@ int IN3 = 4;
 int IN4 = 5;
 
 void setup() {
-    pinMode(ENA, OUTPUT);
-    pinMode(IN1, OUTPUT);
-    pinMode(IN2, OUTPUT);
+	pinMode(ENA, OUTPUT);
+	pinMode(IN1, OUTPUT);
+	pinMode(IN2, OUTPUT);
 }
 
 void loop() {
-    digitalWrite(IN1, HIGH);
-    digitalWrite(IN2, HIGH);
-    digitalWrite(IN3, HIGH);
-    digitalWrite(IN4, HIGH);
-    analogWrite(ENA, 190);
-    analogWrite(ENA, 190);
+	digitalWrite(IN1, HIGH);
+	digitalWrite(IN2, HIGH);
+	digitalWrite(IN3, HIGH);
+	digitalWrite(IN4, HIGH);
+	analogWrite(ENA, 190);
+	analogWrite(ENA, 190);
 
-    delay(5000); // Delay for(5000 milliseconds
+	delay(5000); // Delay for(5000 milliseconds
 
 
-    analogWrite(ENA, 0);
-    analogWrite(ENB, 0);
-    digitalWrite(IN1, LOW);
-    digitalWrite(IN2, LOW);
-    digitalWrite(IN3, LOW);
-    digitalWrite(IN4, LOW);
+	analogWrite(ENA, 0);
+	analogWrite(ENB, 0);
+	digitalWrite(IN1, LOW);
+	digitalWrite(IN2, LOW);
+	digitalWrite(IN3, LOW);
+	digitalWrite(IN4, LOW);
 }
